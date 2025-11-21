@@ -9,9 +9,12 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "contentful": "^11.9.0",
+    "contentful-management": "^11.63.1",
     "next": "16.0.3",
     "react": "19.2.0",
-    "react-dom": "19.2.0"
+    "react-dom": "19.2.0",
+    "simple-react-validator": "^1.6.2"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
